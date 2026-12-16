@@ -14,7 +14,7 @@ export default function Header() {
         <header className="px-6 py-6 ">
             <div className="flex justify-between items-center">
                 <div>
-                    <Link to="/" className="text-2xl font-bold">Bandage</Link>
+                    <Link to="/" className="text-2xl font-bold ">Bandage</Link>
                 </div>
                 <div className="flex gap-6">
                     <button
