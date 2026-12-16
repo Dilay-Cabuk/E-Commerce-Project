@@ -1,4 +1,5 @@
-import { Search, ShoppingCart, Menu } from "lucide-react";
+import { Search, ShoppingCart, Menu, Phone, Mail } from "lucide-react";
+import { FaInstagram, FaYoutube, FaFacebook, FaTwitter } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import { useState } from "react";
 
@@ -11,7 +12,29 @@ export default function Header() {
     }
 
     return (
-        <header className="pt-[23px]">
+        <header className="pt-[23px] lg:pt-0">
+            <div className="hidden lg:flex justify-between items-center w-full h-[58px] bg-text text-white font-bold text-sm leading-6 tracking-[0.2px] px-[30px] ">
+                <div className="flex items-center gap-4">
+                    <div className="flex items-center gap-[5px]">
+                        <Phone className="w-4 h-4" />
+                        <span>(225) 555-0118</span>
+                    </div>
+                    <div className="flex items-center gap-[5px]">
+                        <Mail className="w-4 h-4" />
+                        <span>michelle.rivera@example.com</span>
+                    </div>
+                </div>
+                <div>
+                    <p>Follow Us and get a chance to win 80% off</p>
+                </div>
+                <div className="flex items-center gap-3">
+                    <span>Follow Us:</span>
+                    <FaInstagram />
+                    <FaYoutube />
+                    <FaFacebook />
+                    <FaTwitter />
+                </div>
+            </div>
 
             {/* Logo and Icons */}
             <div className="flex justify-between items-center text-text h-[58px] px-5 min-[414px]:pl-[35px] min-[414px]:pr-[38px]">
