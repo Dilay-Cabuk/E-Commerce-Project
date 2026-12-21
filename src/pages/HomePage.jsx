@@ -2,21 +2,25 @@ import NewCollection from "../components/NewCollection";
 import BrandLogos from "../components/BrandLogos";
 import WeeklyFavorites from "../components/WeeklyFavorites";
 import BestsellerProducts from "../components/BestsellerProducts";
+import AboutContent from "../components/AboutContent";
 
 export default function HomePage() {
     return (
         <div>
             {/* New Collection */}
-            <NewCollection/>
+            <NewCollection />
 
             {/* Brand Logos */}
-            <BrandLogos/>
+            <BrandLogos />
 
             {/* Weekly Favorites */}
-            <WeeklyFavorites/>
+            <WeeklyFavorites />
 
             {/* Bestseller Products */}
-            <BestsellerProducts/>
+            <BestsellerProducts />
+
+            {/* About Content */}
+            <AboutContent />
         </div>
-    ) 
+    )
 }
