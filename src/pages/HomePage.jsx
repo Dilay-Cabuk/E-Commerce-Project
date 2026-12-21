@@ -1,5 +1,9 @@
+import NewCollection from "../components/NewCollection";
+
 export default function HomePage() {
     return (
-        <div>home page kısmı</div>
+        <div>
+            <NewCollection/>
+        </div>
     ) 
 }
