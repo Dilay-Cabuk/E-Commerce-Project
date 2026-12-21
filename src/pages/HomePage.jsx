@@ -1,7 +1,7 @@
 import NewCollection from "../components/NewCollection";
 import BrandLogos from "../components/BrandLogos";
 import WeeklyFavorites from "../components/WeeklyFavorites";
-
+import BestsellerProducts from "../components/BestsellerProducts";
 
 export default function HomePage() {
     return (
@@ -14,6 +14,9 @@ export default function HomePage() {
 
             {/* Weekly Favorites */}
             <WeeklyFavorites/>
+
+            {/* Bestseller Products */}
+            <BestsellerProducts/>
         </div>
     ) 
 }
