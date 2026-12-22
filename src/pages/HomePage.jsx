@@ -4,7 +4,7 @@ import WeeklyFavorites from "../components/WeeklyFavorites";
 import BestsellerProducts from "../components/BestsellerProducts";
 import AboutContent from "../components/AboutContent";
 import ServicesContent from "../components/ServicesContent";
-
+import Posts from "../components/Posts";
 
 export default function HomePage() {
     return (
@@ -26,6 +26,10 @@ export default function HomePage() {
 
             {/* Services Content */}
             <ServicesContent />
+
+            {/* Featured Posts */}
+            <Posts/>
+
         </div>
     )
 }
