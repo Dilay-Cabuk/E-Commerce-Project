@@ -3,6 +3,8 @@ import BrandLogos from "../components/BrandLogos";
 import WeeklyFavorites from "../components/WeeklyFavorites";
 import BestsellerProducts from "../components/BestsellerProducts";
 import AboutContent from "../components/AboutContent";
+import ServicesContent from "../components/ServicesContent";
+
 
 export default function HomePage() {
     return (
@@ -21,6 +23,9 @@ export default function HomePage() {
 
             {/* About Content */}
             <AboutContent />
+
+            {/* Services Content */}
+            <ServicesContent />
         </div>
     )
 }
