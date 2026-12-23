@@ -1,6 +1,6 @@
 import ShopHeader from "../components/ShopHeader";
 import ShopCategories from "../components/ShopCategories";
-
+import ShopFilter from "../components/ShopFilter";
 
 export default function ShopPage() {
 
@@ -8,6 +8,7 @@ export default function ShopPage() {
         <div className="w-full">
             <ShopHeader />
             <ShopCategories />
+            <ShopFilter />
         </div>
     )
 }
