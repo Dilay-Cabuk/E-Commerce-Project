@@ -43,27 +43,30 @@ const brands = [
 
 
 
-export default function BrandLogos() {
+export default function BrandLogos({ variant = "home" }) {
 
+    const isShop = variant === "shop";
 
     return (
-        <section className="flex flex-col items-center gap-15 pt-40 pb-[161px] bg-white w-full
+        <section className={`w-full ${isShop ? "bg-[#FAFAFA]" : "bg-white"}`}>
+            <div className="flex flex-col items-center gap-15 pt-40 pb-[161px] w-full
         lg:flex-row lg:max-w-[1054px] lg:mx-auto lg:gap-[30px] lg:py-[50px]">
 
-            {/* Brand Logos */}
+                {/* Brand Logos */}
 
-            {brands.map((brand) => {
+                {brands.map((brand) => {
 
-                return (
-                    <div className="flex justify-center items-center lg:flex-1" key={brand.name}>
-                        <img
-                            src={brand.src}
-                            alt={brand.name}
-                            className={brand.className}
-                        />
-                    </div>
-                );
-            })}
+                    return (
+                        <div className="flex justify-center items-center lg:flex-1" key={brand.name}>
+                            <img
+                                src={brand.src}
+                                alt={brand.name}
+                                className={brand.className}
+                            />
+                        </div>
+                    );
+                })}
+            </div>
         </section>
     )
-};
+}
