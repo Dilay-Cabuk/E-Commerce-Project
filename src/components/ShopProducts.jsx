@@ -73,7 +73,7 @@ const shopProducts = [
         originalPrice: 16.48,
         discountedPrice: 6.48,
         image: product06,
-        alt: "Woman wearing a yellow puffer vest",
+        alt: "Man wearing a yellow puffer vest",
     },
     {
         id: 7,
@@ -130,3 +130,28 @@ const shopProducts = [
         alt: "Woman wearing a brown jacket",
     },
 ];
+
+
+export default function ShopProducts() {
+
+    return (
+        <section className="flex justify-center w-full bg-white px-4">
+            {/* Shop Product Cards */}
+            <div className="flex flex-col items-center w-full max-w-[328px] gap-[30px] pt-20
+            	lg:flex-row lg:flex-wrap lg:justify-center lg:max-w-[1048px] lg:gap-x-[30px] lg:gap-y-12 lg:pt-12">
+                    {shopProducts.map((product, index) => {
+                        
+                        return (
+                            <div 
+                            key={product.id}
+                            className={`w-full lg:w-[calc((100%-90px)/4)] ${index >= 4 ? "hidden lg:block" : "block"}`}>
+                                <ProductCard 
+                                product={product}
+                                variant="shop"/>
+                            </div>
+                        )
+                    })}
+            </div>
+        </section>
+    )
+}
