@@ -1,6 +1,7 @@
 import ShopHeader from "../components/ShopHeader";
 import ShopCategories from "../components/ShopCategories";
 import ShopFilter from "../components/ShopFilter";
+import ShopProducts from "../components/ShopProducts";
 
 export default function ShopPage() {
 
@@ -9,6 +10,7 @@ export default function ShopPage() {
             <ShopHeader />
             <ShopCategories />
             <ShopFilter />
+            <ShopProducts />
         </div>
     )
 }
