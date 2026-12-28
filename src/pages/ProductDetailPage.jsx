@@ -1,4 +1,5 @@
 import { useParams } from "react-router-dom";
+import ProductGallery from "../components/ProductGallery";
 
 
 export default function ProductDetailPage() {

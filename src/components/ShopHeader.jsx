@@ -1,5 +1,4 @@
-import { Link } from "react-router-dom";
-import { ChevronRight } from "lucide-react";
+import Breadcrumb from "./Breadcrumb";
 
 export default function ShopHeader() {
 
@@ -13,11 +12,7 @@ export default function ShopHeader() {
 
                 {/* Breadcrumb */}
                 <div className="flex flex-col items-center w-full gap-[5px] lg:w-[509px] lg:items-end">
-                    <nav className="flex items-center gap-[15px] py-2.5 text-sm font-bold leading-6 tracking-[0.2px]" aria-label="Breadcrumb">
-                        <Link to="/" className="text-text">Home</Link>
-                        <ChevronRight className="w-5 h-5 text-[#BDBDBD] lg:w-6 lg:h-6" aria-hidden="true" />
-                        <span className="text-secondary lg:text-[#BDBDBD]" aria-current="page">Shop</span>
-                    </nav>
+                    <Breadcrumb />
                 </div>
             </div>
         </section>
