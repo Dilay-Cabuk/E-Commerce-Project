@@ -1,4 +1,4 @@
-import pinkChair from "../assets/product-detail/description/pink-chair.jpg";
+import pinkChair from "../assets/product-detail/description.webp";
 import { ChevronRight } from "lucide-react";
 
 const descriptionText =
