@@ -1,9 +1,26 @@
 import pinkChair from "../assets/product-detail/description/pink-chair.jpg";
+import { ChevronRight } from "lucide-react";
 
 const descriptionText =
     "Met minim Mollie non desert Alamo est sit cliquey dolor do met sent. RELIT official consequent door ENIM RELIT Mollie. Excitation venial consequent sent nostrum met.";
 
 const paragraphs = [1, 2, 3];
+
+const featureTitle = "the quick fox jumps over";
+
+const featureText = "the quick fox jumps over the lazy dog";
+
+const featureGroups = [
+    {
+        id: 1,
+        items: [1, 2, 3, 4],
+    },
+    {
+        id: 2,
+        items: [1, 2, 3],
+    },
+];
+
 
 export default function ProductDescription() {
     return (
@@ -37,7 +54,7 @@ export default function ProductDescription() {
             </div>
 
             {/* Description Content */}
-            <div className="flex flex-col lg:flex-row items-start w-[calc(100%-2rem)] max-w-83 lg:max-w-264 mx-auto gap-7.5 pt-6 lg:pt-10.25 pb-5 lg:pb-3.25">
+            <div className="flex flex-col lg:flex-row items-start w-[calc(100%-2rem)] max-w-83 lg:max-w-264 mx-auto gap-7.5 pt-6 lg:pt-10.25 pb-5 lg:pb-3.25 lg:max-[68rem]:gap-4">
 
                 {/* Description Image */}
                 <div className="relative w-full max-w-83 h-73 lg:h-98 lg:flex-1 min-w-0">
@@ -53,7 +70,7 @@ export default function ProductDescription() {
                 {/* Description Text */}
                 <div className="flex flex-col w-full max-w-83 lg:flex-1 min-w-0 gap-7.5 pt-6.25 lg:pt-0 pb-6.25">
                     <h3 className="text-2xl font-bold leading-8 tracking-[0.1px] text-[#252B42]">
-                        the quick fox jumps over
+                        {featureTitle}
                     </h3>
 
                     <div className="flex flex-col gap-5 text-sm font-medium leading-5 tracking-[0.2px] text-[#737373]">
@@ -62,7 +79,30 @@ export default function ProductDescription() {
                         ))}
                     </div>
                 </div>
+                {/* Description Features */}
+                <div className="flex flex-col w-full max-w-83 lg:flex-1 min-w-0 gap-6.25">
 
+                    {featureGroups.map((group) => {
+
+                        return (
+                            <div className="flex flex-col gap-7.5" key={group.id}>
+                                <h3 className="text-2xl font-bold leading-8 tracking-[0.1px] text-[#252B42]">{featureTitle}</h3>
+                                <ul className="flex flex-col gap-2.5 text-sm font-bold leading-6 tracking-[0.2px] text-[#737373]">
+                                    {group.items.map((item) => {
+
+                                        return (
+                                            <li className="flex items-start gap-5" key={item}>
+                                                <ChevronRight className="w-2.25 h-4 shrink-0" viewBox="8 5 8 14" strokeWidth={1.2} aria-hidden="true" />
+                                                <span className="text-balance">{featureText}</span>
+                                            </li>
+                                        )
+                                    })}
+
+                                </ul>
+                            </div>
+                        )
+                    })}
+                </div>
             </div>
         </section>
     );
