@@ -38,26 +38,26 @@ const brands = [
         src: reddit,
         className: "w-[149px] h-[142px] lg:w-[76px] lg:h-[72px]"
     }
-
 ];
-
-
 
 export default function BrandLogos({ variant = "home" }) {
 
-    const isShop = variant === "shop";
+    const hasGrayBackground = variant === "shop" || variant === "detail";
 
     return (
-        <section className={`w-full ${isShop ? "bg-[#FAFAFA]" : "bg-white"}`}>
+        <section className={`w-full ${hasGrayBackground ? "bg-[#FAFAFA]" : "bg-white"}`}>
+
             <div className="flex flex-col items-center gap-15 pt-40 pb-[161px] w-full
-        lg:flex-row lg:max-w-[1054px] lg:mx-auto lg:gap-[30px] lg:py-[50px]">
+                lg:flex-row lg:max-w-[1054px] lg:mx-auto lg:gap-[30px] lg:py-[50px]">
 
                 {/* Brand Logos */}
 
                 {brands.map((brand) => {
-
                     return (
-                        <div className="flex justify-center items-center lg:flex-1" key={brand.name}>
+                        <div
+                            className="flex justify-center items-center lg:flex-1"
+                            key={brand.name}
+                        >
                             <img
                                 src={brand.src}
                                 alt={brand.name}
@@ -66,7 +66,8 @@ export default function BrandLogos({ variant = "home" }) {
                         </div>
                     );
                 })}
+
             </div>
         </section>
-    )
+    );
 }
