@@ -1,6 +1,7 @@
 import ProductOverview from "../components/ProductOverview";
 import ProductDescription from "../components/ProductDescription";
 import ProductDetailBestsellers from "../components/ProductDetailBestsellers";
+import BrandLogos from "../components/BrandLogos";
 
 export default function ProductDetailPage() {
     return (
@@ -8,6 +9,7 @@ export default function ProductDetailPage() {
             <ProductOverview />
             <ProductDescription />
             <ProductDetailBestsellers />
+            <BrandLogos variant="detail" />
         </>
     );
 }

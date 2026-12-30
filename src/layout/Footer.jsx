@@ -98,6 +98,9 @@ export default function Footer() {
                             <div className="flex w-full h-[58px] rounded-[5px] overflow-hidden border border-[#E5E5E5] text-sm leading-7 tracking-[0.2px]">
                                 <input
                                     type="email"
+                                    id="newsletter-email"
+                                    name="email"
+                                    autoComplete="email"
                                     placeholder="Your Email"
                                     aria-label="Email address"
                                     className="flex-1 min-w-0 bg-[#F9F9F9] px-5 placeholder:text-secondary"
